@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tech Stack | Tobi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900 dark:bg-black dark:text-gray-100 transition-colors duration-300">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 dark:bg-black/80 backdrop-blur border-b border-gray-200 dark:border-gray-800">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-blue-700 dark:text-blue-300">Tobi</a>
+      <ul class="hidden md:flex items-center gap-6">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="tech.html">Tech Stack</a></li>
+        <li><a class="nav-link" href="achievements.html">Achievements</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/tobi-jolly" target="_blank" class="text-xl hover:opacity-80"><i class="fab fa-github"></i></a></li>
+      </ul>
+      <div class="flex items-center gap-3">
+        <button 
+          id="menu-btn" 
+          class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" 
+          aria-label="Toggle menu"
+>
+          <!-- Hamburger icon -->
+          <i id="open-icon" class="fa-solid fa-bars text-xl"></i>
+
+          <!-- Close icon (hidden by default) -->
+          <i id="close-icon" class="fa-solid fa-xmark text-xl hidden"></i>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 border-t border-gray-200 dark:border-gray-800">
+      <a class="block py-2 nav-link" href="index.html">Home</a>
+      <a class="block py-2 nav-link" href="about.html">About</a>
+      <a class="block py-2 nav-link" href="tech.html">Tech Stack</a>
+      <a class="block py-2 nav-link" href="achievements.html">Achievements</a>
+      <a class="block py-2 nav-link" href="contact.html">Contact</a>
+      <a class="block py-2" href="https://github.com/tobi-jolly" target="_blank"><i class="fab fa-github mr-2"></i> GitHub</a>
+    </div>
+  </header>
+
+  <!-- Tech Grid -->
+  <section class="max-w-6xl mx-auto px-4 pt-10 pb-14">
+    <h1 class="text-3xl md:text-4xl font-bold mb-8">Tech Stack</h1>
+    <p class="text-gray-600 dark:text-gray-300 mb-8">Tools & technologies I use.</p>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 justify-items-center">
+      <!-- Copy/paste to add new badges -->
+      <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML">
+      <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS">
+      <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/-Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart">
+      <img src="https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
+      <img src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black" alt="React">
+      <img src="https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind">
+      <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
+      <img src="https://img.shields.io/badge/-Notion-000000?style=flat&logo=notion&logoColor=white" alt="Notion">
+      <img src="https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma">
+      <img src="https://img.shields.io/badge/-Adobe_Photoshop-31A8FF?style=flat&logo=adobe-photoshop&logoColor=white" alt="Photoshop">
+      <img src="https://img.shields.io/badge/-CapCut-000000?style=flat&logo=capcut&logoColor=white" alt="CapCut">
+      <img src="https://img.shields.io/badge/-Canva-00C4CC?style=flat&logo=canva&logoColor=white" alt="Canva">
+      <img src="https://img.shields.io/badge/-Google_Workspace-4285F4?style=flat&logo=google&logoColor=white" alt="Google Workspace">
+      <img src="https://img.shields.io/badge/-Microsoft_Office-D83B01?style=flat&logo=microsoft-office&logoColor=white" alt="Microsoft Office">
+      <img src="https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel">
+    </div>
+  </section>
+
+  <footer class="border-t border-gray-200 dark:border-gray-800 py-6 text-center">
+    <p>© <span id="year"></span> Tobi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

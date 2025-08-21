@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Tobi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900 dark:bg-black dark:text-gray-100 transition-colors duration-300">
+
+  <!-- Navbar (same across pages) -->
+  <header class="sticky top-0 z-50 bg-white/90 dark:bg-black/80 backdrop-blur border-b border-gray-200 dark:border-gray-800">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-blue-700 dark:text-blue-300">Tobi</a>
+      <ul class="hidden md:flex items-center gap-6">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="tech.html">Tech Stack</a></li>
+        <li><a class="nav-link" href="achievements.html">Achievements</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li><a href="https://github.com/tobi-jolly" target="_blank" class="text-xl hover:opacity-80"><i class="fab fa-github"></i></a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <button 
+          id="menu-btn" 
+          class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" 
+          aria-label="Toggle menu"
+>
+          <!-- Hamburger icon -->
+          <i id="open-icon" class="fa-solid fa-bars text-xl"></i>
+
+          <!-- Close icon (hidden by default) -->
+          <i id="close-icon" class="fa-solid fa-xmark text-xl hidden"></i>
+        </button>
+      </div>
+      
+    </nav>
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 border-t border-gray-200 dark:border-gray-800">
+      <a class="block py-2 nav-link" href="index.html">Home</a>
+      <a class="block py-2 nav-link" href="about.html">About</a>
+      <a class="block py-2 nav-link" href="tech.html">Tech Stack</a>
+      <a class="block py-2 nav-link" href="achievements.html">Achievements</a>
+      <a class="block py-2 nav-link" href="contact.html">Contact</a>
+      <a class="block py-2" href="https://github.com/tobi-jolly" target="_blank"><i class="fab fa-github mr-2"></i> GitHub</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="max-w-4xl mx-auto px-4 pt-10 pb-12">
+    <h1 class="text-3xl md:text-4xl font-bold mb-6">About Me</h1>
+    <div class="rounded-2xl p-6 bg-gray-100 dark:bg-zinc-900">
+      <p class="mb-4">Hello World! I'm <strong>Tobiloba Jolaiya</strong>, a Nigerian software developer who enjoys building projects that make life easier (or at least slightly less annoying).</p>
+      <p class="mb-4">I’m currently studying <strong>Software Engineering </strong> and working with <strong>HTML, CSS, JavaScript, Python, C++, Flutter, Dart</strong>, and more.</p>
+      <p class="mb-4 font-semibold">I enjoy:</p>
+      <ul class="list-disc list-inside space-y-2">
+        <li>Crafting clean and functional code</li>
+        <li>Experimenting with new tools and frameworks</li>
+        <li>Tackling bugs</li>
+        <li>Learning through real projects and practical challenges</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="border-t border-gray-200 dark:border-gray-800 py-6 text-center">
+    <p>© <span id="year"></span> Tobi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

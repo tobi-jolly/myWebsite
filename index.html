@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tobi | Portfolio</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900 dark:bg-black dark:text-gray-100 transition-colors duration-300">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 dark:bg-black/80 backdrop-blur border-b border-gray-200 dark:border-gray-800">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-blue-700 dark:text-blue-300">Tobi</a>
+
+      <ul class="hidden md:flex items-center gap-6">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="tech.html">Tech Stack</a></li>
+        <li><a class="nav-link" href="achievements.html">Achievements</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li>
+          <a href="https://github.com/tobi-jolly" target="_blank" class="text-xl hover:opacity-80" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <button 
+          id="menu-btn" 
+          class="md:hidden p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800" 
+          aria-label="Toggle menu"
+>
+          <!-- Hamburger icon -->
+          <i id="open-icon" class="fa-solid fa-bars text-xl"></i>
+
+          <!-- Close icon (hidden by default) -->
+          <i id="close-icon" class="fa-solid fa-xmark text-xl hidden"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden open:bg-white dark:open:bg-black px-4 pb-4 border-t border-gray-200 dark:border-gray-800">
+      <a class="block py-2 nav-link" href="index.html">Home</a>
+      <a class="block py-2 nav-link" href="about.html">About</a>
+      <a class="block py-2 nav-link" href="tech.html">Tech Stack</a>
+      <a class="block py-2 nav-link" href="achievements.html">Achievements</a>
+      <a class="block py-2 nav-link" href="contact.html">Contact</a>
+      <a class="block py-2" href="https://github.com/tobi-jolly" target="_blank"><i class="fab fa-github mr-2"></i> GitHub</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="section-pad max-w-6xl mx-auto px-4 pt-14 pb-10 text-center">
+    <h1 class="hero-fade text-4xl md:text-6xl font-extrabold leading-tight">
+      Hey there, I'm <span class="text-blue-700 dark:text-blue-300">Tobi Jolaiya</span>
+    </h1>
+    <p class="hero-fade mt-4 text-lg md:text-xl text-gray-600 dark:text-gray-300">
+      Software Engineering Student • Web & App Developer • Lifelong Learner
+    </p>
+    <div class="hero-fade mt-8 flex flex-wrap justify-center gap-4">
+      <a href="contact.html" class="px-6 py-3 rounded-lg bg-blue-600 text-white hover:bg-blue-700">Let’s Connect</a>
+      <a href="https://github.com/tobi-jolly" target="_blank" class="px-6 py-3 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-900">
+        <i class="fab fa-github mr-2"></i> GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- Quick About -->
+  <section class="section-pad max-w-6xl mx-auto px-4 py-10">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card rounded-2xl p-6 bg-gray-100 dark:bg-zinc-900">
+        <h2 class="text-2xl font-bold mb-3">About Me</h2>
+        <p class="text-gray-700 dark:text-gray-300">
+          I'm a Nigerian software developer who enjoys building projects that make life easier (or at least less annoying).
+          Currently studying Software Engineering. I work with HTML, CSS, JavaScript, Python, C++, Flutter, Dart, and more.
+        </p>
+        <a href="about.html" class="inline-block mt-4 text-blue-600 dark:text-blue-400 hover:underline">Read more →</a>
+      </div>
+      <div class="card rounded-2xl p-6 bg-gray-100 dark:bg-zinc-900">
+        <h2 class="text-2xl font-bold mb-3">Tech Stack</h2>
+        <p class="text-gray-700 dark:text-gray-300">I love crafting clean UIs and learning new frameworks.</p>
+        <a href="tech.html" class="inline-block mt-4 text-blue-600 dark:text-blue-400 hover:underline">See tools →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Preview -->
+
+  <section class="section-pad max-w-6xl mx-auto px-4 py-10">
+    <h2 class="text-3xl font-bold mb-6 text-center">Featured Projects</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Duplicate & edit these cards easily -->
+
+      <article class="card rounded-2xl p-5 bg-gray-100 dark:bg-zinc-900">
+        <h3 class="font-semibold text-lg">Task Manager App</h3>
+        <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Task categories, search, and local storage.</p>
+        <a href="https://github.com/tobi-jolly/taskm-app" target="_blank" class="mt-3 inline-block text-blue-600 dark:text-blue-400 hover:underline">View repo →</a>
+      </article>
+
+      <article class="card rounded-2xl p-5 bg-gray-100 dark:bg-zinc-900">
+        <h3 class="font-semibold text-lg">eLearning App</h3>
+        <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Learn, research and create.</p>
+        <a href="https://github.com/tobi-jolly/temu-udemy" target="_blank" class="mt-3 inline-block text-blue-600 dark:text-blue-400 hover:underline">View repo →</a>
+      </article>     
+      
+      <article class="card rounded-2xl p-5 bg-gray-100 dark:bg-zinc-900">
+        <h3 class="font-semibold text-lg">A Dog Food Website</h3>
+        <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Modern responsive website with just HTML, CSS & JS.</p>
+        <a href="https://github.com/tobi-jolly/dogFood" target="_blank" class="mt-3 inline-block text-blue-600 dark:text-blue-400 hover:underline">View repo →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-pad max-w-6xl mx-auto px-4 py-12 text-center">
+    <div class="rounded-2xl p-8 bg-blue-600 text-white">
+      <h3 class="text-2xl font-bold">Got a project or idea?</h3>
+      <p class="mt-2 opacity-90">I’m always open to collaboration and internships.</p>
+      <a href="contact.html" class="mt-4 inline-block px-6 py-3 rounded-lg bg-white text-blue-700 hover:bg-blue-50">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 dark:border-gray-800 py-6 text-center">
+    <p>© <span id="year"></span> Tobi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
